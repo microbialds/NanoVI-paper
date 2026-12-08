@@ -25,7 +25,7 @@ place where they are kept and changed.
 | `docs/design/unknown_component.md` | Design note for the unknown-taxon component, dropped after the benchmark (a negative result, §9) |
 | `docs/design/ambiguity_groups.md` | Design note for the ambiguity groups (Phase 14) |
 | `docs/reviewer_response_point9.md` | Response to point 9 of the preprint's review (software engineering) |
-| `nanovi/` | NanoVI, as a git submodule pinned at the v1.1.0 tag |
+| `nanovi/` | NanoVI, as a git submodule pinned at the v1.2.0 tag |
 
 Paths such as `bin/`, `main.nf` or `conf/` in the reports are NanoVI's files: the
 `nanovi/` checkout.
@@ -127,20 +127,20 @@ current release. To rerun a part as it was run, check `nanovi/` out at that comm
 | Manuscript figure 9 | the Phase 13-15 commits above (`fig_options.tsv` rearranges their results) | `docs/paper/make_figures.py` `fig9_options` |
 
 The Phase 13-15 scripts import modules that NanoVI 1.1.0 does not have (`identical_16s.py`'s
-rules, `ambiguity_groups.py`, `copy_numbers.py`), so they need `NANOVI_REPO` pointed at a
-checkout of the commit above, or of NanoVI 1.2.0 or later.
+rules, `ambiguity_groups.py`, `copy_numbers.py`); `nanovi/` has them since v1.2.0. To rerun one
+as it was run, point `NANOVI_REPO` at a checkout of the commit above.
 
 The arms whose options Phase 7b removed from NanoVI (unknown component, per-base score,
 identity and aligned-length filters, `--error-profile all`, pruning off) run only with
 `bin/` at `34d0411`; `harness.py` stops before any work when `bin/` lacks an option an
-arm needs. With `nanovi/` at v1.1.0, `make_figures.py` and `clinical.py analyse`
+arm needs. With `nanovi/` at v1.2.0, `make_figures.py` and `clinical.py analyse`
 reproduce the committed figure data byte for byte and the clinical tables to the last
 floating-point digit (differences below 1e-15, from Python's set order).
 
 ## Citation
 
 Cite the NanoVI preprint (Curiqueo, Fuentes-Santander and Ugalde, bioRxiv 2026,
-doi:10.64898/2026.03.07.710315) and NanoVI 1.1.0; `CITATION.cff` has both.
+doi:10.64898/2026.03.07.710315) and NanoVI 1.2.0; `CITATION.cff` has both.
 
 ## License
 

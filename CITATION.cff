@@ -36,8 +36,8 @@ preferred-citation:
 references:
   - type: software
     title: "NanoVI"
-    version: "1.1.0"
-    date-released: "2026-10-29"
+    version: "1.2.0"
+    date-released: "2026-12-08"
     authors:
       - family-names: Curiqueo
         given-names: Carolina
@@ -46,5 +46,5 @@ references:
       - family-names: Ugalde
         given-names: Juan A.
     repository-code: "https://github.com/microbialds/NanoVI"
-    url: "https://github.com/microbialds/NanoVI/releases/tag/v1.1.0"
+    url: "https://github.com/microbialds/NanoVI/releases/tag/v1.2.0"
     license: MIT
